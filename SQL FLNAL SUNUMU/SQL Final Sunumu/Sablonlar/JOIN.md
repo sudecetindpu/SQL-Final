@@ -1,0 +1,1 @@
+ [[PRIMARY KEY]] ve [[FOREIGN KEY]] üzerinden iki tabloyu birleştirir. #sql #join
