@@ -1,0 +1,1 @@
+ SELECT Sorgusu Tablolardan veri çekmek için kullanılır. Genellikle [[WHERE]] ve [[GROUP BY]] ile birlikte yazılır. #sql #sorgu

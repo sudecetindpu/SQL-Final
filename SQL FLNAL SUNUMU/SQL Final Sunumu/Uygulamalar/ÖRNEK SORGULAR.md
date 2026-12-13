@@ -1,0 +1,1 @@
+[[SELECT]] ve [[WHERE]] birlikte kullanımı: SELECT * FROM Ogrenciler WHERE Not > 70; #sql #uygulama
